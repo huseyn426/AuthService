@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tural\\OneDrive\\Desktop\\C#\\ConsoleApp24\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2438932-A702-42F2-AA82-F15A06076459}|ConsoleApp24\\ConsoleApp24.csproj|c:\\users\\tural\\onedrive\\desktop\\c#\\consoleapp24\\consoleapp24\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2438932-A702-42F2-AA82-F15A06076459}|ConsoleApp24\\ConsoleApp24.csproj|solutionrelative:consoleapp24\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2438932-A702-42F2-AA82-F15A06076459}|ConsoleApp24\\ConsoleApp24.csproj|c:\\users\\tural\\onedrive\\desktop\\c#\\consoleapp24\\consoleapp24\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2438932-A702-42F2-AA82-F15A06076459}|ConsoleApp24\\ConsoleApp24.csproj|solutionrelative:consoleapp24\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\tural\\OneDrive\\Desktop\\C#\\ConsoleApp24\\ConsoleApp24\\AuthService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp24\\AuthService.cs",
+              "ToolTip": "C:\\Users\\tural\\OneDrive\\Desktop\\C#\\ConsoleApp24\\ConsoleApp24\\AuthService.cs",
+              "RelativeToolTip": "ConsoleApp24\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T10:41:12.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tural\\OneDrive\\Desktop\\C#\\ConsoleApp24\\ConsoleApp24\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp24\\Program.cs",
+              "ToolTip": "C:\\Users\\tural\\OneDrive\\Desktop\\C#\\ConsoleApp24\\ConsoleApp24\\Program.cs",
+              "RelativeToolTip": "ConsoleApp24\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T10:33:42.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
